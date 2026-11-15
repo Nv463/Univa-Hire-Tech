@@ -29,7 +29,7 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
 
             <div className="pt-2">
               <a
-                href="/public/assets/aistudio/UNIVA_HIRE_TECH_Company_Profile_50c91189.pdf"
+                href="/assets/aistudio/UNIVA_HIRE_TECH_Company_Profile_50c91189.pdf"
                 download="UNIVA_HIRE_TECH_Company_Profile.pdf"
                 target="_blank"
                 rel="noreferrer"
