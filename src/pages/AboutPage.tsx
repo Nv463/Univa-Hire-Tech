@@ -81,7 +81,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onNavigate }) => {
 
           <div className="pt-4 flex flex-wrap gap-4">
             <a
-              href="/public/assets/aistudio/UNIVA_HIRE_TECH_Company_Profile_50c91189.pdf"
+              href="/assets/aistudio/UNIVA_HIRE_TECH_Company_Profile_50c91189.pdf"
               download="UNIVA_HIRE_TECH_Company_Profile.pdf"
               target="_blank"
               rel="noreferrer"
