@@ -6,7 +6,7 @@ import {defineConfig} from 'vite';
 export default defineConfig(() => {
   return {
     plugins: [react(), tailwindcss()],
-    publicDir: false,
+    publicDir: 'public',
     build: {
       // Vercel serves the generated static SPA from dist; API routes run as serverless functions.
       outDir: 'dist',
