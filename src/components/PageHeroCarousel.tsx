@@ -83,7 +83,7 @@ export const PageHeroCarousel: React.FC<PageHeroCarouselProps> = ({
       </div>
 
       {children && (imageOnly
-        ? children
+        ? <div className="relative z-10 pb-32 sm:pb-0">{children}</div>
         : <div className="relative z-10">{children}</div>)}
 
       <div
